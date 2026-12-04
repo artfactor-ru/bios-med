@@ -311,9 +311,14 @@
     }
 
     &.hero-services-detail.hero-doctor {
+        @include bp.mq(tablet-xl) {
+            padding-bottom: 240px;
+        }
+
         @include bp.mq(mobile-xl) {
             min-height: 900px;
             padding-top: 150px;
+            padding-bottom: 34px;
         }
 
         .hero__description {
@@ -628,12 +633,11 @@
         }
 
         @include bp.mq(mobile-xl) {
-            right: auto;
-            bottom: 34px;
-            left: 50%;
+            position: relative;
+            inset: auto;
             width: 266px;
             height: 266px;
-            transform: translateX(-50%);
+            margin: -148px auto 0;
         }
 
         img {
