@@ -188,6 +188,14 @@
         grid-template-rows: 0fr;
         opacity: 0;
 
+        .card-details-last {
+            margin-bottom: 0;
+        }
+
+        .card-details-empty {
+            display: none;
+        }
+
         > * {
             min-height: 0;
             margin-block: 0;
