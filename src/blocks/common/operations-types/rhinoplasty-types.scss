@@ -9,6 +9,7 @@
         padding-top: 70px;
         padding-bottom: 44px;
     }
+
     @include bp.mq(mobile-xl) {
         padding-top: 40px;
         padding-bottom: 32px;
@@ -16,6 +17,14 @@
 
     .operations-types-card__text p {
         margin: 0;
+    }
+
+    .operations-types-card__buttons {
+        margin-top: 20px;
+
+        @include bp.mq(mobile-xl) {
+            margin-top: 0;
+        }
     }
 
     h2 {

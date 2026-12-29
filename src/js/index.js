@@ -20,7 +20,7 @@ import { preparingSurgery } from "../blocks/common/preparing-surgery/preparing-s
 import { popupFindMore } from "../components/common/popup-find-more/popup-find-more.js";
 import { popupWhatThis } from "../components/common/popup-what-this/popup-what-this.js";
 import { popupWhoSuitable } from "../components/common/popup-who-suitable/popup-who-suitable.js";
-import { initExpandButtons } from "../components/general/operations-types-card/operations-types-card.js";
+import { mobileCardDetails } from "../components/general/operations-types-card/operations-types-card.js";
 import { popupRehabilitation } from "../components/common/popup-rehabilitation/popup-rehabilitation.js";
 import { surgeons } from "../blocks/common/surgeons/surgeons.js";
 import { expertAdvice } from "../blocks/common/expert-advice/expert-advice.js";
@@ -30,9 +30,7 @@ import { advantagesVideo } from "../blocks/common/advantages/about-advantages.js
 import { operationalExaminationSlider } from "../blocks/common/operational-examination/operational-examination.js";
 import { aboutExcellenceSlider } from "../blocks/common/about-excellence/about-excellence.js";
 import { officialDocumentsSlider } from "../blocks/common/official-documents/official-documents.js";
-import {
-    beforeAfterDescriptionSlider
-} from "../blocks/common/before-after-description/before-after-description-slider.js";
+import { beforeAfterDescriptionSlider } from "../blocks/common/before-after-description/before-after-description-slider.js";
 import { breastBeforeAfterSlider } from "../blocks/common/breast-before-after/breast-before-after.js";
 import { bodyBeforeAfterSlider } from "../blocks/common/body-before-after/body-before-after.js";
 import { specialOfferSlider } from "../blocks/common/special-offer/special-offer.js";
@@ -45,7 +43,7 @@ import { articleTextToggle } from "../blocks/common/article-text/article-text.js
 import { heroVideo } from "../blocks/common/hero/hero-contacts.js";
 import { contactsSocialToggle } from "../blocks/common/contacts-social/contacts-social.js";
 import { contactAddressVideo } from "../blocks/common/contact-address/contact-address.js";
-import { initPopupHandler } from './utils/popup-handler.js';
+import { initPopupHandler } from "./utils/popup-handler.js";
 import { popupReconstructiveRhinoplasty } from "../components/common/popup-reconstructive-rhinoplasty/popup-reconstructive-rhinoplasty.js";
 import { popupFeedbackSuccess } from "../components/common/popup-feedback-success/popup-feedback-success.js";
 
@@ -71,7 +69,7 @@ const components = [
     popupFindMore,
     popupWhatThis,
     popupWhoSuitable,
-    initExpandButtons,
+    mobileCardDetails,
     popupRehabilitation,
     surgeons,
     expertAdvice,

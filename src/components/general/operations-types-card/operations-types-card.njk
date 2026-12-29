@@ -1,4 +1,4 @@
-{% macro operationsTypesCard(icon, title, textItems, buttons = [], showReadMore = false, labels = [], footerLinks = [], isImage = false, serviceId = '', iconType = 'image') %}
+{% macro operationsTypesCard(icon, title, textItems, buttons = [], labels = [], footerLinks = [], isImage = false, serviceId = '', iconType = 'image') %}
 <div class="operations-types-card" data-service-id="{{ serviceId }}">
     <div class="operations-types-card__double-border">
         <div class="operations-types-card__icon-wrapper">
@@ -33,9 +33,6 @@
                         {% endif %}
                     {% endfor %}
                 </div>
-                {% if showReadMore %}
-                    <button class="operations-types-card__read-more">Читать все</button>
-                {% endif %}
             </div>
             <div class="operations-types-card__buttons">
                 {% if footerLinks.length %}

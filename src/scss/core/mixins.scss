@@ -18,6 +18,16 @@
     -webkit-box-orient: vertical;
 }
 
+@mixin text-button {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 120%;
+    color: var(--color-3);
+    background: transparent;
+    border: none;
+}
+
 @mixin button-gradient($padding: 16px 38px) {
     position: relative;
     display: flex;
