@@ -70,6 +70,7 @@
 
             @include bp.mq(mobile-xl) {
                 width: 100%;
+                min-width: 0;
             }
 
             &:last-child {
@@ -84,6 +85,10 @@
 
             &__inner {
                 padding: 59px 25px 50px;
+
+                @include bp.mq(mobile-xl) {
+                    padding-block: 20px 6px;
+                }
             }
 
             &__icon {
@@ -102,6 +107,11 @@
             &__title {
                 font-size: 26px;
                 text-align: left;
+
+                @include bp.mq(mobile-xl) {
+                    margin-bottom: 4px;
+                    overflow-wrap: anywhere;
+                }
             }
 
             &__text {

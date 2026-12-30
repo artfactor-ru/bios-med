@@ -20,9 +20,13 @@ function markContentEnd(content) {
 }
 
 export function mobileCardDetails(context = document) {
-    const cards = context.querySelectorAll(
-        ".operations-types-card__text, .rehabilitation-rhinoplasty .border-card__content"
-    );
+    const cards = context.querySelectorAll(`
+        .operations-types-card__text,
+        .rehabilitation-rhinoplasty .border-card__content,
+        .technology__grid .information-card__text,
+        .surgeons__footer-text,
+        .surgeons-enlargemen__footer-text
+    `);
 
     cards.forEach((content) => {
         if (content.dataset.init === "true" || !content.textContent.trim()) return;

@@ -224,9 +224,26 @@
         margin-inline: auto;
     }
 
-    .operations-types-card .card-details-toggle {
+    .operations-types-card .card-details-toggle,
+    .technology__grid .card-details-toggle {
         padding-inline: 0;
         margin-left: 0;
+    }
+
+    .surgeons__footer-item,
+    .surgeons-enlargemen__footer-item {
+        .card-details-toggle {
+            color: var(--color-white);
+
+            &:hover:not(:disabled),
+            &:focus-visible {
+                text-decoration: underline;
+            }
+        }
+
+        .card-details-panel {
+            margin-top: 6px;
+        }
     }
 
     .undergoing-surgery .operations-types-card__text-wrapper {
